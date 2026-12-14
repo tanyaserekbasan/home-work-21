@@ -21,7 +21,7 @@ const {
 } = movie;
 console.log(genre, rating);
 
-const { country = "Unknow" } = movie;
+const { country = "Unknown" } = movie;
 console.log(country);
 
 // Завдання 2. Робота з масивами та Spread
